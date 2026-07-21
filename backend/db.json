@@ -1,0 +1,82 @@
+{
+  "register": [
+    {
+      "username": "Prajwal",
+      "email": "mysofficeuse@gmail.com",
+      "password": "1234",
+      "phone": "7483526212",
+      "age": "23",
+      "gender": "Male",
+      "id": "I81xFNEs_7c"
+    },
+    {
+      "username": "Pavan N",
+      "email": "pavannp280@gmail.com",
+      "password": "2001",
+      "phone": "7019147245",
+      "age": "24",
+      "gender": "Male",
+      "id": "mLycP_TTv8E"
+    }
+  ],
+  "login": [],
+  "members": [
+    {
+      "memberName": "Dishanth",
+      "memberPlan": "Elite",
+      "totalFee": 3500,
+      "amountPaid": 1500,
+      "joinedOn": "7/9/2026",
+      "id": "gVwhTYhzek8"
+    },
+    {
+      "memberName": "Sakshi",
+      "memberPlan": "Premium",
+      "totalFee": 2000,
+      "amountPaid": 2000,
+      "joinedOn": "7/9/2026",
+      "id": "two4mq4Bni8"
+    }
+  ],
+  "payments": [
+    {
+      "memberId": null,
+      "memberName": "Ashish Kumar",
+      "type": "Payment",
+      "description": "Membership Payment",
+      "amount": 500,
+      "transaction": "7/7/2026, 12:55:06 PM",
+      "id": "FSkPKJwqd4k"
+    },
+    {
+      "memberId": "two4mq4Bni8",
+      "memberName": "Sakshi",
+      "type": "Payment",
+      "description": "Membership Payment",
+      "amount": 700,
+      "transaction": "11/7/2026, 6:26:51 pm",
+      "id": "YjzA04yXNI4"
+    }
+  ],
+  "ptRequest": [
+    {
+      "memberId": "Dishanth - gVwhTYhzek8",
+      "trainerPreference": "Yoga",
+      "slot": "Afternoon [12-2 PM]",
+      "goal": "Weight Gain",
+      "status": "APPROVED",
+      "date": "7/9/2026",
+      "id": "XI8R3uo1i8U"
+    },
+    {
+      "memberId": "Sakshi - two4mq4Bni8",
+      "trainerPreference": "",
+      "slot": "Any Available Slot",
+      "goal": "weight gain",
+      "status": "PENDING",
+      "date": "11/7/2026",
+      "id": "CA9GqppSHZ8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
